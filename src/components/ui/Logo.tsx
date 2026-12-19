@@ -3,14 +3,15 @@ import { cn } from "../../lib/utils";
 type LogoProps = {
   tone?: "dark" | "light";
   className?: string;
+  href?: string;
 };
 
-export function Logo({ tone = "dark", className }: LogoProps) {
+export function Logo({ tone = "dark", className, href = "#home" }: LogoProps) {
   const light = tone === "light";
 
   return (
     <a
-      href="#home"
+      href={href}
       aria-label="PacksYourBags — back to top"
       className={cn(
         "group inline-flex shrink-0 items-center gap-2.5 rounded-xl focus-visible:outline-offset-4",

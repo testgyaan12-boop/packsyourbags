@@ -1,5 +1,6 @@
 import { ArrowUpRight, BookOpen, Clock } from "lucide-react";
 import { GUIDES, type Guide } from "../../data/site";
+import { buttonClass } from "../ui/Button";
 import { Reveal } from "../ui/Reveal";
 import { SectionHeading } from "../ui/SectionHeading";
 
@@ -47,7 +48,7 @@ export function FieldNotes({ onOpenGuide }: FieldNotesProps) {
       </div>
 
       <div className="mt-10 grid gap-5 md:grid-cols-3">
-        {GUIDES.map((guide, index) => (
+        {GUIDES.slice(0, 3).map((guide, index) => (
           <Reveal key={guide.id} delay={index * 0.08} className="h-full">
             <button
               type="button"
@@ -97,6 +98,13 @@ export function FieldNotes({ onOpenGuide }: FieldNotesProps) {
             </button>
           </Reveal>
         ))}
+      </div>
+
+      <div className="mt-8 flex justify-center">
+        <a href="/blog" className={buttonClass({ variant: "outlineLight", size: "md" })}>
+          Open the travel journal
+          <ArrowUpRight className="h-4 w-4" strokeWidth={2.5} aria-hidden="true" />
+        </a>
       </div>
     </div>
   );

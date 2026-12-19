@@ -6,11 +6,18 @@ import { Button } from "../ui/Button";
 import { Logo } from "../ui/Logo";
 
 type HeaderProps = {
-  activeSection: NavSection;
+  activeSection: NavSection | null;
   onPlan: () => void;
+  linkPrefix?: string;
+  activePage?: "home" | "blog";
 };
 
-export function Header({ activeSection, onPlan }: HeaderProps) {
+export function Header({
+  activeSection,
+  onPlan,
+  linkPrefix = "",
+  activePage = "home",
+}: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -30,7 +37,7 @@ export function Header({ activeSection, onPlan }: HeaderProps) {
       )}
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:h-[76px] lg:px-8">
-        <Logo />
+        <Logo href={`${linkPrefix}#home`} />
 
         <nav aria-label="Primary" className="hidden lg:block">
           <ul className="flex items-center gap-1 rounded-full border border-ocean-950/10 bg-cream-50/70 p-1.5 shadow-[0_10px_30px_-24px_rgba(7,37,44,0.55)] backdrop-blur">
@@ -39,7 +46,7 @@ export function Header({ activeSection, onPlan }: HeaderProps) {
               return (
                 <li key={item.id}>
                   <a
-                    href={`#${item.id}`}
+                    href={`${linkPrefix}#${item.id}`}
                     aria-current={active ? "location" : undefined}
                     className={cn(
                       "inline-flex h-9 items-center rounded-full px-4 text-[0.84rem] font-bold transition-colors duration-200",
@@ -53,6 +60,20 @@ export function Header({ activeSection, onPlan }: HeaderProps) {
                 </li>
               );
             })}
+            <li>
+              <a
+                href="/blog"
+                aria-current={activePage === "blog" ? "page" : undefined}
+                className={cn(
+                  "inline-flex h-9 items-center rounded-full px-4 text-[0.84rem] font-bold transition-colors duration-200",
+                  activePage === "blog"
+                    ? "bg-ocean-950 text-cream-50"
+                    : "text-ocean-900/70 hover:bg-cream-100 hover:text-ocean-950",
+                )}
+              >
+                Blog
+              </a>
+            </li>
           </ul>
         </nav>
 

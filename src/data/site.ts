@@ -459,6 +459,111 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    id: "spiti-valley-june",
+    title: "Spiti Valley in June: what the photos don't tell you",
+    category: "Destination",
+    readTime: "6 min read",
+    image: "/images/trip-spiti.webp",
+    imageAlt: "A whitewashed Himalayan monastery below snow-dusted peaks in Spiti",
+    excerpt:
+      "Moonland roads, cold mornings and the one village you should not rush through.",
+    intro:
+      "Spiti does not ease you in. The road climbs, the phone signal disappears and suddenly the only thing on your to-do list is finding a chai stall with a view.",
+    sections: [
+      {
+        heading: "Give yourself a slow first day",
+        paragraphs: [
+          "The drive from Chandigarh is long and beautiful, but your body needs a soft landing. Keep the first afternoon light: a short walk, an early dinner and a proper night's sleep before the high passes begin.",
+          "Pack a warm layer even in June. Mornings at Key and Chandratal can feel like early spring, while the afternoon sun makes you forget you ever owned a jacket.",
+        ],
+      },
+      {
+        heading: "The villages are the point",
+        paragraphs: [
+          "Do not treat Spiti as a checklist of viewpoints. A morning in a tiny village, watching the day start around the monastery, will stay with you longer than any summit photo.",
+          "Eat where the family eats, buy the local apricots and leave a little room in your bag for something handmade. The best souvenirs here are not souvenirs at all — they are stories.",
+        ],
+      },
+      {
+        heading: "Leave room for the road",
+        paragraphs: [
+          "Road timings in the mountains are suggestions, not promises. A landslide or a herd of sheep can add an hour, and some of the best stops are not on any schedule.",
+          "Keep one afternoon unplanned and let your trip host point you toward the quiet viewpoint, the tiny café or the lake that is not on the internet yet.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "meghalaya-monsoon",
+    title: "Meghalaya in monsoon: rain, waterfalls and a plan that bends",
+    category: "Destination",
+    readTime: "5 min read",
+    image: "/images/trip-meghalaya.webp",
+    imageAlt: "A tall waterfall dropping into a lush green gorge in Meghalaya",
+    excerpt:
+      "The clouds are part of the scenery. Here is how to enjoy the wettest, greenest version of Meghalaya.",
+    intro:
+      "In Meghalaya, the forecast says rain and the locals say 'of course'. Once you stop fighting it, the monsoon turns out to be the best time to see the state at full volume.",
+    sections: [
+      {
+        heading: "Dress for the weather, not the photo",
+        paragraphs: [
+          "A light rain shell, quick-dry trousers and sandals with grip will do more for your mood than any umbrella. Keep your phone and camera in a dry bag and accept that your shoes will be wet by lunch.",
+          "Pack one warm layer for Shillong evenings and a spare pair of socks for the drive home. Small comforts matter when the clouds are sitting on the road.",
+        ],
+      },
+      {
+        heading: "Chase the water, not the schedule",
+        paragraphs: [
+          "Waterfalls in the monsoon are loud, full and completely different from their winter selves. Some viewpoints close after heavy rain, so let your local guide make the call each morning.",
+          "The living root bridges are at their most magical when the forest is dripping. Go early, take your time on the steps and stop for tea at the village on the other side.",
+        ],
+      },
+      {
+        heading: "Build in a dry-day backup",
+        paragraphs: [
+          "A museum, a market morning or a long lunch are not wasted time — they are your backup plan when the sky truly opens. Shillong's cafés and Khasi kitchens are worth a slow afternoon anyway.",
+          "The best monsoon days are the ones with no fixed plan: a short walk, a steaming bowl of something local and a view that changes every ten minutes.",
+        ],
+      },
+    ],
+  },
+  {
+    id: "bali-without-checklist",
+    title: "Bali without the checklist: slow mornings and good warungs",
+    category: "Destination",
+    readTime: "5 min read",
+    image: "/images/trip-bali.webp",
+    imageAlt: "A Balinese sea temple silhouetted against a fiery sunset",
+    excerpt:
+      "A four-day rhythm of rice fields, warung lunches and cliffside sunsets — with space to do nothing.",
+    intro:
+      "Bali is easy to over-plan. The trick is to pick a few anchors and leave the rest of the day open for whatever the island puts in front of you.",
+    sections: [
+      {
+        heading: "Forests in the morning, sea in the evening",
+        paragraphs: [
+          "Start in Ubud while the rice fields are still empty and the air is cool. By mid-morning the tour buses arrive, so that is your cue for a long breakfast and a wander through the back lanes.",
+          "Save the south for sunset. Uluwatu's cliffside temple is busy, but the walk down the path and the first wash of orange light make it worth it.",
+        ],
+      },
+      {
+        heading: "Eat where the scooters are parked",
+        paragraphs: [
+          "The best meals are rarely in places with a host standing outside. Look for a busy warung with a short menu, order what the table next to you is having and ask for the sambal on the side.",
+          "Try one local dish every day and one thing you cannot pronounce. Balinese cooking is gentle, bright and built for sharing.",
+        ],
+      },
+      {
+        heading: "Take the island day, skip the rush",
+        paragraphs: [
+          "Nusa Penida is stunning, but it is also a long day with an early start. Choose one island and one viewpoint rather than racing around the coast, and let the boat ride be part of the adventure.",
+          "If you only have four days, build in one afternoon with nothing scheduled: a pool, a book and the sound of the sea.",
+        ],
+      },
+    ],
+  },
 ];
 
 export const GALLERY_CATEGORIES = [

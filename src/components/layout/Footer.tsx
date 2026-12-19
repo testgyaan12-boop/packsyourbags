@@ -11,9 +11,10 @@ import { InstagramIcon, WhatsAppIcon } from "../ui/SocialIcons";
 
 type FooterProps = {
   onPlan: () => void;
+  linkPrefix?: string;
 };
 
-export function Footer({ onPlan }: FooterProps) {
+export function Footer({ onPlan, linkPrefix = "" }: FooterProps) {
   const year = new Date().getFullYear();
   const whatsappHref = `https://wa.me/${CONTACT.whatsappNumber}`;
 
@@ -48,7 +49,7 @@ export function Footer({ onPlan }: FooterProps) {
       <div className="relative mx-auto max-w-7xl px-5 pb-[calc(7.5rem+env(safe-area-inset-bottom))] pt-16 sm:px-8 lg:px-10 lg:pb-10 lg:pt-20">
         <div className="grid gap-12 border-b border-cream-50/10 pb-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
-            <Logo tone="light" />
+            <Logo tone="light" href={`${linkPrefix}#home`} />
             <p className="mt-5 max-w-sm text-[0.98rem] leading-relaxed text-cream-50/65">
               Small-group escapes, thoughtful planning and honest travel notes — packed by people
               who would rather be outside.
@@ -94,7 +95,10 @@ export function Footer({ onPlan }: FooterProps) {
               <ul className="mt-5 space-y-3 text-sm font-semibold text-cream-50/68">
                 {NAV_ITEMS.map((item) => (
                   <li key={item.id}>
-                    <a href={`#${item.id}`} className="transition-colors hover:text-mango-300">
+                    <a
+                      href={`${linkPrefix}#${item.id}`}
+                      className="transition-colors hover:text-mango-300"
+                    >
                       {item.longLabel}
                     </a>
                   </li>
@@ -106,22 +110,39 @@ export function Footer({ onPlan }: FooterProps) {
               <h2 className="eyebrow text-mango-300">Good to know</h2>
               <ul className="mt-5 space-y-3 text-sm font-semibold text-cream-50/68">
                 <li>
-                  <a href="#trips" className="transition-colors hover:text-mango-300">
+                  <a
+                    href={`${linkPrefix}#trips`}
+                    className="transition-colors hover:text-mango-300"
+                  >
                     Group trips
                   </a>
                 </li>
                 <li>
-                  <a href="#guides" className="transition-colors hover:text-mango-300">
+                  <a
+                    href={`${linkPrefix}#guides`}
+                    className="transition-colors hover:text-mango-300"
+                  >
                     Field notes
                   </a>
                 </li>
                 <li>
-                  <a href="#plan" className="transition-colors hover:text-mango-300">
+                  <a href="/blog" className="transition-colors hover:text-mango-300">
+                    Travel journal
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={`${linkPrefix}#plan`}
+                    className="transition-colors hover:text-mango-300"
+                  >
                     One-to-one planning
                   </a>
                 </li>
                 <li>
-                  <a href="#faq" className="transition-colors hover:text-mango-300">
+                  <a
+                    href={`${linkPrefix}#faq`}
+                    className="transition-colors hover:text-mango-300"
+                  >
                     FAQs
                   </a>
                 </li>
@@ -167,7 +188,7 @@ export function Footer({ onPlan }: FooterProps) {
         <div className="flex flex-col gap-4 pt-6 text-xs font-semibold text-cream-50/45 sm:flex-row sm:items-center sm:justify-between">
           <p>© {year} PacksYourBags. Packed with care, powered by curiosity.</p>
           <a
-            href="#home"
+            href={`${linkPrefix}#home`}
             className="inline-flex items-center gap-2 self-start rounded-full border border-cream-50/15 px-4 py-2 text-cream-50/75 transition hover:border-mango-300 hover:text-mango-300 sm:self-auto"
           >
             Back to top

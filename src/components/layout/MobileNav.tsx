@@ -2,10 +2,11 @@ import { NAV_ITEMS, type NavSection } from "../../data/site";
 import { cn } from "../../lib/utils";
 
 type MobileNavProps = {
-  activeSection: NavSection;
+  activeSection: NavSection | null;
+  linkPrefix?: string;
 };
 
-export function MobileNav({ activeSection }: MobileNavProps) {
+export function MobileNav({ activeSection, linkPrefix = "" }: MobileNavProps) {
   return (
     <nav
       aria-label="Mobile navigation"
@@ -20,7 +21,7 @@ export function MobileNav({ activeSection }: MobileNavProps) {
             return (
               <li key={item.id}>
                 <a
-                  href={`#${item.id}`}
+                  href={`${linkPrefix}#${item.id}`}
                   aria-label={item.id === "trips" ? "Trips and travel guides" : item.label}
                   aria-current={active ? "location" : undefined}
                   className={cn(

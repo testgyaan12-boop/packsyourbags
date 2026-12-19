@@ -14,6 +14,8 @@ import { MobileNav } from "./components/layout/MobileNav";
 import { GuideModal } from "./components/modals/GuideModal";
 import { PlanModal } from "./components/modals/PlanModal";
 import { TripModal } from "./components/modals/TripModal";
+import { BlogPage } from "./components/pages/BlogPage";
+import { BlogPostPage } from "./components/pages/BlogPostPage";
 import {
   SECTION_IDS,
   type Guide,
@@ -23,7 +25,7 @@ import { useActiveSection } from "./hooks/useActiveSection";
 import type { ConnectPrefill, PlanPreset, TripQuery } from "./lib/app-types";
 import { scrollToSectionRespectingMotion } from "./lib/utils";
 
-export default function App() {
+function HomePage() {
   const activeSection = useActiveSection(SECTION_IDS);
   const [tripFilter, setTripFilter] = useState<TripQuery>({
     category: "All",
@@ -121,4 +123,18 @@ export default function App() {
       <PlanModal preset={planPreset} onClose={() => setPlanPreset(null)} />
     </div>
   );
+}
+
+export default function App() {
+  const path = window.location.pathname.replace(/\/+$/, "") || "/";
+
+  if (path === "/blog") {
+    return <BlogPage />;
+  }
+
+  if (path.startsWith("/blog/")) {
+    return <BlogPostPage slug={decodeURIComponent(path.slice("/blog/".length))} />;
+  }
+
+  return <HomePage />;
 }

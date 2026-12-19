@@ -6,6 +6,7 @@ import { Marquee } from "./components/sections/Marquee";
 import { PlanSection } from "./components/sections/PlanSection";
 import { Services } from "./components/sections/Services";
 import { Testimonials } from "./components/sections/Testimonials";
+import { TopCarousel } from "./components/sections/TopCarousel";
 import { Trips } from "./components/sections/Trips";
 import { Footer } from "./components/layout/Footer";
 import { Header } from "./components/layout/Header";
@@ -84,12 +85,10 @@ export default function App() {
       <Header activeSection={activeSection} onPlan={() => openPlan()} />
 
       <main id="main-content" tabIndex={-1} className="outline-none">
-        <Hero
-          onPlan={openPlan}
-          onFindTrips={handleFindTrips}
-          onOpenTrip={openTrip}
-          onOpenGuide={openGuide}
-        />
+        <Hero onPlan={openPlan} onFindTrips={handleFindTrips} />
+        <div className="relative mx-auto max-w-7xl px-5 pb-8 sm:px-6 lg:px-8">
+          <TopCarousel onOpenTrip={openTrip} onOpenGuide={openGuide} />
+        </div>
         <Marquee />
         <Services onPlan={openPlan} />
         <Trips

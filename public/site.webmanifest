@@ -1,0 +1,17 @@
+{
+  "name": "PacksYourBags",
+  "short_name": "PacksYourBags",
+  "description": "Curated group trips, one-to-one travel planning and field-tested travel guides.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07252c",
+  "theme_color": "#07252c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

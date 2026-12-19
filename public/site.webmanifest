@@ -1,8 +1,11 @@
 {
+  "id": "/",
   "name": "PacksYourBags",
   "short_name": "PacksYourBags",
-  "description": "Curated group trips, one-to-one travel planning and field-tested travel guides.",
+  "description": "Curated group trips in India and abroad, one-to-one travel planning and field-tested travel guides.",
+  "lang": "en-IN",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#07252c",
   "theme_color": "#07252c",

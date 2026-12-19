@@ -84,7 +84,12 @@ export default function App() {
       <Header activeSection={activeSection} onPlan={() => openPlan()} />
 
       <main id="main-content" tabIndex={-1} className="outline-none">
-        <Hero onPlan={openPlan} onFindTrips={handleFindTrips} />
+        <Hero
+          onPlan={openPlan}
+          onFindTrips={handleFindTrips}
+          onOpenTrip={openTrip}
+          onOpenGuide={openGuide}
+        />
         <Marquee />
         <Services onPlan={openPlan} />
         <Trips

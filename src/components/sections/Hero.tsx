@@ -13,15 +13,20 @@ import { useState, type FormEvent } from "react";
 import {
   MONTHS,
   TRIP_CATEGORIES,
+  type Guide,
+  type Trip,
   type TripFilterCategory,
 } from "../../data/site";
 import type { PlanPreset, TripQuery } from "../../lib/app-types";
 import { Button, buttonClass } from "../ui/Button";
 import { Reveal } from "../ui/Reveal";
+import { TopCarousel } from "./TopCarousel";
 
 type HeroProps = {
   onPlan: (preset?: PlanPreset) => void;
   onFindTrips: (query: TripQuery) => void;
+  onOpenTrip: (trip: Trip) => void;
+  onOpenGuide: (guide: Guide) => void;
 };
 
 const AVATARS = [
@@ -39,7 +44,7 @@ const CATEGORY_LABELS: Record<TripFilterCategory, string> = {
   Culture: "Culture & colour",
 };
 
-export function Hero({ onPlan, onFindTrips }: HeroProps) {
+export function Hero({ onPlan, onFindTrips, onOpenTrip, onOpenGuide }: HeroProps) {
   const [category, setCategory] = useState<TripFilterCategory>("All");
   const [month, setMonth] = useState("All");
 
@@ -76,7 +81,9 @@ export function Hero({ onPlan, onFindTrips }: HeroProps) {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
-        <div className="grid gap-x-8 gap-y-9 lg:grid-cols-12 lg:items-center">
+        <TopCarousel onOpenTrip={onOpenTrip} onOpenGuide={onOpenGuide} />
+
+        <div className="mt-10 grid gap-x-8 gap-y-9 sm:mt-12 lg:mt-14 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7 lg:col-start-1 lg:row-start-1">
             <Reveal>
               <span className="inline-flex items-center gap-2 rounded-full border-2 border-ocean-950/10 bg-cream-50/80 py-1.5 pl-2 pr-3.5 text-[10.5px] font-extrabold uppercase tracking-[0.14em] text-ocean-900/80 shadow-[0_8px_20px_-18px_rgba(7,37,44,0.5)] backdrop-blur sm:text-[11px]">

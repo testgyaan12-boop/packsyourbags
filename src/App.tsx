@@ -107,7 +107,7 @@ function HomePage() {
       </main>
 
       <Footer onPlan={() => openPlan()} />
-      <MobileNav activeSection={activeSection} />
+      <MobileNav activeSection={activeSection} activePage="home" />
 
       <TripModal
         trip={activeTrip}

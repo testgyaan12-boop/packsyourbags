@@ -29,9 +29,9 @@ export const SECTION_IDS = NAV_ITEMS.map((item) => item.id);
 export const CONTACT = {
   email: "hello@packsyourbags.com",
   phoneDisplay: "+91 98765 43210",
-  phoneE164: "+919876543210",
-  whatsappNumber: "919876543210",
-  instagramUrl: "https://www.instagram.com/packsyourbags",
+  phoneE164: "+919372195581",
+  whatsappNumber: "919372195581",
+  instagramUrl: "https://www.instagram.com/packsyourbags03",
   instagramHandle: "@packsyourbags",
 };
 

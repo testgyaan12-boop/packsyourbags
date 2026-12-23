@@ -352,7 +352,7 @@ export function BlogPage() {
       </main>
 
       <Footer linkPrefix="/" onPlan={() => setPlanPreset({})} />
-      <MobileNav activeSection={null} linkPrefix="/" />
+      <MobileNav activeSection={null} linkPrefix="/" activePage="blog" />
       <PlanModal preset={planPreset} onClose={() => setPlanPreset(null)} />
     </div>
   );

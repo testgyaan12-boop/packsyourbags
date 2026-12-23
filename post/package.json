@@ -1,0 +1,13 @@
+{
+  "name": "packsyourbags-instagram-posts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.mjs",
+    "generate:aurangabad": "node generate.mjs --collection=aurangabad"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
